@@ -13,11 +13,13 @@
     "join": null,
     "server": null
   },
-  "friends": [],
+  "friends": [
+    "papelito69"
+  ],
   "stats": {
     "hours": 0.0,
     "streak": 0,
     "favorite": null
   },
-  "updated": 1797562973
+  "updated": 1797563153
 }
